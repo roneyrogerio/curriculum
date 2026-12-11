@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.11.0](https://github.com/roneyrogerio/curriculum/compare/v0.10.1...v0.11.0) (2026-12-11)
+
+
+### Funcionalidades
+
+* atualizar o currículo com a Proaba mês a mês, IA e fábrica de software agêntica ([23d61c0](https://github.com/roneyrogerio/curriculum/commit/23d61c0f76162658f147a803d3c44a3a8e2b7597))
+
 ## [0.10.1](https://github.com/roneyrogerio/curriculum/compare/v0.10.0...v0.10.1) (2026-10-02)
 
 
