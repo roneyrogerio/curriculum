@@ -32,7 +32,10 @@ export const PRODUCTS = new Set([
   "prometheus","grafana","datadog","newrelic","opentelemetry","jaeger","zipkin","sentry",
   "linux","unix","bash","shell","nginx","apache","envoy","istio","traefik",
   "git","jira","confluence","postman","swagger","openapi","protobuf","grpc","graphql",
-  "vertex","sagemaker","rekognition","cloudformation","prisma","gin","vitest","playwright"
+  "vertex","sagemaker","rekognition","cloudformation","prisma","gin","vitest","playwright",
+  "nestjs","kysely","zod","testcontainers","elasticmq","realtimekit","elevenlabs",
+  "openai","anthropic","claude","gemini","ollama","llama","langchain","llamaindex",
+  "copilot","cursor","antigravity","mcp","rag"
 ]);
 
 export function normalize(value: string) {

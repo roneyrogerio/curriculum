@@ -128,8 +128,12 @@ const contactItems = [
             <li class="entry">
               <p class="entry__dates">
                 <time datetime={position.startDate}>{position.start}</time>
-                <span aria-hidden="true"> — </span>
-                <time datetime={position.endDate}>{position.end}</time>
+                {position.end !== position.start && (
+                  <>
+                    <span aria-hidden="true"> — </span>
+                    {position.endDate ? <time datetime={position.endDate}>{position.end}</time> : <span>{position.end}</span>}
+                  </>
+                )}
               </p>
               <div class="entry__body">
                 <h3 class="entry__title">{position.title}</h3>

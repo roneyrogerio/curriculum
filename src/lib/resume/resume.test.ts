@@ -260,9 +260,10 @@ describe("verification of what the model wrote", () => {
   it("allows a synonym the entry itself vouches for", () => {
     // The project lists Go in its stack, so a rewrite of one of its bullets
     // may say "Golang": one name for one thing.
-    const projectBullet = facts.projects[0].highlights[0].id;
+    const goProject = facts.projects.findIndex((entry) => entry.source.stack.includes("Go"));
+    const projectBullet = facts.projects[goProject].highlights[0].id;
     const plan = fullPlan();
-    plan.projects[0].bullets[0] = { sourceId: projectBullet, text: "Servidor autoritativo em Golang." };
+    plan.projects[goProject].bullets[0] = { sourceId: projectBullet, text: "Servidor autoritativo em Golang." };
     const { violations } = verifyPlan(cv, facts, plan);
     expect(violations).toHaveLength(0);
   });

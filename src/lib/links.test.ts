@@ -87,7 +87,9 @@ describe("what the exported files link to", () => {
         .map((match) => match[1])
         .filter((target) => target.includes("certificados"));
 
-      expect(targets.length).toBe(7);
+      const cv = cvByLocale[locale];
+      const published = [...cv.education, ...cv.courses].filter((entry) => entry.url).length;
+      expect(targets.length).toBe(published);
       expect(targets.filter((target) => target.startsWith("/"))).toEqual([]);
       expect(targets).toContain(`${siteUrl}/certificados/diploma.png`);
     }

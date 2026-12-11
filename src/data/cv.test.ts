@@ -1,4 +1,5 @@
 import { describe, expect, it } from "vitest";
+import { headlineOf } from "../lib/headline";
 import { allLocales, cvByLocale } from "./index";
 import type { CV } from "./types";
 
@@ -64,12 +65,21 @@ describe.each(entries)("%s", (_locale, cv: CV) => {
      */
     const shapes = new Set(
       cv.positions.flatMap((position) =>
-        [position.start, position.end].map((value) =>
-          value.replace(/\p{L}+/gu, "M").replace(/\d{4}/g, "Y")
-        )
+        [position.start, position.end]
+          .filter((value) => value !== cv.labels.present)
+          .map((value) => value.replace(/\p{L}+/gu, "M").replace(/\d{4}/g, "Y"))
       )
     );
     expect([...shapes]).toHaveLength(1);
+  });
+
+  it("ends a position with the present label exactly when it has no end date", () => {
+    // An open position is written as "atual", not as a month that has not
+    // ended, and only the most recent one can be open.
+    cv.positions.forEach((position, index) => {
+      expect(position.end === cv.labels.present).toBe(position.endDate === undefined);
+      if (position.endDate === undefined) expect(index).toBe(0);
+    });
   });
 
   it("lists positions from most to least recent", () => {
@@ -100,6 +110,12 @@ describe.each(entries)("%s", (_locale, cv: CV) => {
     expect(cv.seoDescription.length).toBeGreaterThan(70);
     expect(cv.seoDescription.length).toBeLessThanOrEqual(200);
     expect(cv.seoTitle.length).toBeLessThanOrEqual(75);
+  });
+
+  it("keeps the headline short enough to be read whole at a glance", () => {
+    // LinkedIn shows about the first 60 to 70 characters of a headline in its
+    // search results, and the line under the name is reused there.
+    expect(headlineOf(cv).length).toBeLessThanOrEqual(70);
   });
 
   it("does not repeat keywords already spelled out in the skills section", () => {

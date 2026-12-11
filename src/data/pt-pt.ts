@@ -25,143 +25,158 @@ export const ptPt: CV = {
   gender: "masculine",
   disciplines: [
     { name: "Backend" },
-    { name: "Frontend" },
     { name: "Full Stack" },
-    { name: "DevOps" }
+    { name: "IA" }
   ],
   technologies: [
-    { name: "Go", alias: ["Golang"] },
     { name: "Node.js" },
-    { name: "React" },
     { name: "TypeScript" },
-    { name: "Kubernetes", alias: ["K8s"] }
+    { name: "Go" },
+    { name: "React" },
+    { name: "AWS" }
   ],
-  seoTitle: "Roney de Oliveira — Software Engineer Backend, Frontend e DevOps",
+  seoTitle: "Roney de Oliveira — Software Engineer Backend, Full Stack e IA",
   seoDescription:
-    "Currículo de Roney de Oliveira, Software Engineer com 8 anos de experiência em Go, Node.js, React, microsserviços, AWS, GCP, Oracle Cloud, Kubernetes e Knative. Disponível para funções remotas.",
+    "Currículo de Roney de Oliveira, Software Engineer com 8 anos em Node.js, TypeScript, Go, React, AWS e Kubernetes, IA em produção e engenharia agêntica. Disponível para funções remotas.",
   summary: [
-    "Engenheiro de software com experiência em aplicações web, APIs e microsserviços em produção, atuando de ponta a ponta entre backend, frontend e práticas DevOps.",
-    "Trabalho principalmente com Go, PostgreSQL, Node.js e React, além de cloud (AWS, GCP e Oracle Cloud), contentores e arquitetura orientada a serviços.",
-    "Foco em código simples, escalável e de fácil manutenção, com interesse contínuo em performance, concorrência e sistemas distribuídos."
+    "Engenheiro de software com 8 anos de experiência em backend e full stack, com Node.js, TypeScript, Go, React e PostgreSQL. Desenvolvo e mantenho APIs, microsserviços e processamento assíncrono com filas na AWS, no GCP e na Cloudflare, com atenção à idempotência e à observabilidade.",
+    "Também coloco funcionalidades de IA em produção, com LLMs, saídas estruturadas em JSON Schema, validação das respostas em código, anonimização de dados pessoais e evals com LLM como juiz.",
+    "Trabalho com fábricas de software agênticas de ponta a ponta, do desenho dos agentes, hooks e controlos de CI no Claude Code à entrega diária através delas, em projetos de clientes e próprios. Os agentes planeiam, escrevem os testes antes do código, implementam, revêem e auditam a segurança, e o merge é sempre decidido por uma pessoa."
   ],
   contact,
   skillGroups: [
+    {
+      title: "IA e engenharia agêntica",
+      skills: [
+        { name: "Engenharia agêntica", alias: ["Fábrica de software agêntica", "Agentic SDLC", "Spec-Driven Development"], level: 4 },
+        { name: "Claude Code", alias: ["Subagentes e hooks"], level: 5 },
+        { name: "Integração de LLMs", alias: ["OpenAI", "Gemini", "Claude"], level: 4 },
+        { name: "Saídas estruturadas", alias: ["Structured Outputs", "JSON Schema"], level: 4 },
+        { name: "Avaliação de LLMs", alias: ["Evals", "LLM como juiz"], level: 4 },
+        { name: "Guardrails de LLM", alias: ["Validação de saída", "Anonimização de dados pessoais"], level: 4 },
+        { name: "LLMs locais", alias: ["Ollama", "llama.cpp"], level: 4 }
+      ]
+    },
     {
       title: "Linguagens e frameworks",
       skills: [
         { name: "Go", alias: ["Golang"], level: 5 },
         { name: "TypeScript", level: 4 },
-        { name: "JavaScript", level: 4 },
         { name: "Node.js", level: 4 },
-        { name: "PHP", level: 4 },
-        { name: "WordPress", level: 3 },
-        { name: "C", level: 3 },
-        { name: "C++", level: 3 },
-        { name: "Python", level: 2 }
-      ]
-    },
-    {
-      title: "Frontend",
-      skills: [
+        { name: "JavaScript", level: 4 },
+        { name: "Express", level: 4 },
         { name: "React", level: 4 },
         { name: "Next.js", alias: ["App Router"], level: 4 },
-        { name: "HTML e CSS", level: 4 },
-        { name: "Astro", level: 4 },
-        { name: "Vite", level: 4 },
-        { name: "Three.js", level: 3 },
-        { name: "Interfaces responsivas", level: 4 }
+        { name: "PHP", level: 4 },
+        { name: "C e C++", level: 3 },
+        { name: "Python", level: 2 }
       ]
     },
     {
       title: "Backend e arquitetura",
       skills: [
         { name: "Microsserviços", alias: ["Microservices"], level: 5 },
-        { name: "APIs REST", alias: ["REST APIs"], level: 5 },
+        { name: "APIs REST", alias: ["REST APIs", "OpenAPI"], level: 5 },
         { name: "GraphQL", level: 3 },
+        { name: "Mensagens e filas", alias: ["Amazon SQS", "Google Pub/Sub", "Arquitetura orientada a eventos"], level: 4 },
+        { name: "Processamento assíncrono", alias: ["Outbox", "Retry", "DLQ"], level: 4 },
+        { name: "Idempotência", alias: ["Idempotency", "Concorrência"], level: 4 },
         { name: "Webhooks", level: 4 },
-        { name: "Server-Sent Events", alias: ["SSE"], level: 4 },
-        { name: "Vídeo em tempo real", alias: ["Cloudflare RealtimeKit", "Streaming"], level: 3 },
-        { name: "Idempotência", alias: ["Idempotency"], level: 4 },
-        { name: "Gin", level: 4 },
-        { name: "Arquitetura orientada a serviços", alias: ["SOA"], level: 4 },
-        { name: "Versionamento de APIs", alias: ["Versionamento de contratos"], level: 4 },
-        { name: "Testes automatizados", level: 4 },
-        { name: "Desenvolvimento seguro", alias: ["Segurança"], level: 4 },
-        { name: "Revisão de código", alias: ["Code review"], level: 4 },
-        { name: "Desenvolvimento assistido por IA", alias: ["AI-assisted development"], level: 4 },
-        { name: "Mensageria assíncrona", alias: ["Comunicação assíncrona"], level: 4 },
-        { name: "Resiliência", alias: ["Tolerância a falhas"], level: 4 },
-        { name: "Escalabilidade", level: 5 },
-        { name: "Otimização de desempenho", alias: ["Performance"], level: 4 }
+        { name: "Tempo real", alias: ["WebSocket", "Server-Sent Events", "SSE", "MQTT"], level: 4 },
+        { name: "Testes automatizados", alias: ["Vitest", "Jest", "Playwright", "Testcontainers"], level: 4 },
+        { name: "Desenvolvimento seguro", alias: ["Segurança", "JWT", "RBAC"], level: 4 }
       ]
     },
     {
-      title: "Cloud e operações",
+      title: "Cloud e DevOps",
       skills: [
-        { name: "AWS Lambda", alias: ["Serverless"], level: 5 },
-        { name: "Amazon S3", level: 4 },
-        { name: "Amazon RDS", level: 4 },
-        { name: "AWS CloudFormation", level: 4 },
-        { name: "AWS API Gateway", level: 3 },
-        { name: "AWS Rekognition", level: 3 },
-        { name: "Google Cloud Platform", alias: ["GCP"], level: 4 },
-        { name: "Cloud Run", level: 4 },
-        { name: "Cloudflare R2", alias: ["Armazenamento de objetos"], level: 3 },
-        { name: "BigQuery", level: 3 },
-        { name: "Pub/Sub", level: 3 },
-        { name: "Vertex AI", level: 3 },
-        { name: "Oracle Cloud Infrastructure", alias: ["OCI", "Oracle Cloud"], level: 3 },
-        { name: "Oracle Kubernetes Engine", alias: ["OKE"], level: 4 },
-        { name: "Observabilidade", alias: ["Monitoramento"], level: 4 },
-        { name: "OpenTelemetry", alias: ["Rastreamento distribuído", "Tracing"], level: 3 },
-        { name: "Troubleshooting de produção", level: 5 },
-        { name: "DevOps", level: 5 }
+        { name: "AWS", alias: ["Lambda", "Serverless", "S3", "RDS", "API Gateway", "CloudFormation", "Rekognition"], level: 4 },
+        { name: "Google Cloud Platform", alias: ["GCP", "Cloud Run", "BigQuery", "Vertex AI"], level: 4 },
+        { name: "Cloudflare", alias: ["Workers", "Workflows", "R2", "AI Gateway", "RealtimeKit"], level: 4 },
+        { name: "Oracle Cloud", alias: ["OCI", "OKE"], level: 3 },
+        { name: "Docker", level: 5 },
+        { name: "Kubernetes", alias: ["K8s", "Knative"], level: 4 },
+        { name: "Terraform", alias: ["Infraestrutura como código", "IaC"], level: 4 },
+        { name: "CI/CD com GitHub Actions", alias: ["Integração e entrega contínuas", "GitLab CI"], level: 4 },
+        { name: "Observabilidade", alias: ["OpenTelemetry", "Prometheus", "Jaeger"], level: 4 },
+        { name: "Linux", level: 5 }
       ]
     },
     {
-      title: "Dados e plataforma",
+      title: "Dados",
       skills: [
-        { name: "PostgreSQL", alias: ["Bancos de dados relacionais"], level: 4 },
+        { name: "PostgreSQL", alias: ["Bases de dados relacionais"], level: 4 },
         { name: "MongoDB", level: 3 },
         { name: "SQLite", level: 3 },
-        { name: "Prisma", level: 3 },
-        { name: "Modelagem de dados", level: 4 },
-        { name: "Otimização de consultas", level: 4 },
-        { name: "Linux", level: 5 },
-        { name: "Execução local de LLMs", alias: ["Self-hosted LLM", "Inferência local"], level: 3 },
-        { name: "Llama", alias: ["Ollama"], level: 3 },
-        { name: "API da OpenAI", alias: ["OpenAI API", "LLM"], level: 4 },
-        { name: "Saídas estruturadas com JSON Schema", alias: ["Structured Outputs"], level: 4 },
-        { name: "Engenharia de prompt", alias: ["Prompt engineering"], level: 4 },
-        { name: "Redes para serviços", level: 4 },
-        { name: "Docker", level: 5 },
-        { name: "Kubernetes", alias: ["K8s"], level: 4 },
-        { name: "Knative", level: 4 },
-        { name: "CI/CD com GitHub Actions", alias: ["Integração e entrega contínuas"], level: 4 },
-        { name: "Terraform", alias: ["Infraestrutura como código", "IaC"], level: 4 },
-        { name: "Git, GitLab, Jira e Bash", level: 4 }
+        { name: "ORMs e query builders", alias: ["Prisma", "Kysely"], level: 3 },
+        { name: "Modelação de dados", alias: ["Otimização de consultas"], level: 4 }
       ]
     }
   ],
   positions: [
     {
-      title: "Desenvolvedor Full Stack",
+      title: "Engenheiro de Software Full Stack (IA)",
+      company: "Proaba",
+      companyUrl: "https://proaba.com.br",
+      employment: "Freelance",
+      start: "dez/2026",
+      end: "atual",
+      startDate: "2026-12-01",
+      location: "Remoto",
+      highlights: [
+        "Mensagem de evolução para a família gerada por IA: Workflow durável com Gemini Flash em que progresso, números e datas vêm do código, nunca do modelo; um validador determinístico verifica referências, nomes e tom, com uma ronda de reparação, e nomes, telefones e CPF são anonimizados antes da chamada.",
+        "Eval com 11 casos de ouro e dois juízes LLM (Claude Opus) que confirmam os achados um do outro, com custo medido por chamada e limite por execução; os ajustes guiados pelo eval levaram as execuções com erro grave de 15 para 1, em 33.",
+        "Gravação de sessões no telemóvel e no tablet: câmara e microfone religados quando a página volta ao primeiro plano, como invariante de um reducer coberto por um teste que percorre 204.205 sequências de eventos."
+      ]
+    },
+    {
+      title: "Engenheiro de Software Full Stack (IA)",
+      company: "Proaba",
+      companyUrl: "https://proaba.com.br",
+      employment: "Freelance",
+      start: "nov/2026",
+      end: "nov/2026",
+      startDate: "2026-11-01",
+      endDate: "2026-11-30",
+      location: "Remoto",
+      highlights: [
+        "Geração de plano de intervenção por IA entregue de ponta a ponta em seis partes: assistente de cinco passos, pedido ditado e transcrito de forma assíncrona (202 com callback), rascunho revisável e limite de tempo que cancela a chamada ao modelo.",
+        "Gravação ao vivo à prova de quebras de rede: reconexão automática, teste de microfone e monitor de silêncio, e um script idempotente, com dry run por omissão, que reconstrói as gravações cujos webhooks se perderam.",
+        "Relatório de atividade individual e de equipa, com âmbito definido pelas permissões de quem consulta e a evolução de cada criança por avaliação."
+      ]
+    },
+    {
+      title: "Engenheiro de Software Full Stack (IA)",
+      company: "Proaba",
+      companyUrl: "https://proaba.com.br",
+      employment: "Freelance",
+      start: "out/2026",
+      end: "out/2026",
+      startDate: "2026-10-01",
+      endDate: "2026-10-31",
+      location: "Remoto",
+      highlights: [
+        "Fábrica de software agêntica da equipa no Claude Code: seis papéis (planeador, prototipador, implementador, QA, auditor de segurança e revisor de PR), cada um com modelo e esforço próprios; hooks testados bloqueiam merge por agente, push para a main e PR fora do template. Depois, portado para o Google Antigravity.",
+        "Anamnese gravada e transcrita, com sugestões de preenchimento do formulário extraídas por LLM (Gemini Flash, saída estruturada por JSON Schema), cada uma ancorada no excerto citado e no instante em que foi dito.",
+        "Base da geração de plano em Cloudflare Workflows: contrato Zod estrito, dados de entrada em blocos delimitados fora do prompt de sistema, referências obtidas no Vertex AI Search usadas só como inspiração, com descarte do texto copiado delas, e cada passo otimizado de 60–150 ms para caber nos 10 ms de CPU do Workers."
+      ]
+    },
+    {
+      title: "Engenheiro de Software Full Stack (IA)",
       company: "Proaba",
       companyUrl: "https://proaba.com.br",
       employment: "Freelance",
       start: "ago/2026",
       end: "set/2026",
       startDate: "2026-08-19",
-      endDate: "2026-09-17",
+      endDate: "2026-09-30",
       location: "Remoto",
       highlights: [
         "Transmissão ao vivo e gravação de sessões com Cloudflare RealtimeKit numa plataforma de clínica infantil: criação da sala, emissão de token por participante, provisionamento de presets e encerramento ao fim, tudo no servidor.",
         "Gravação escrita direto no Cloudflare R2, com transcrição automática e reprodução na própria tela da sessão.",
         "Webhooks do provedor tratados com idempotência: eventos sobrepostos deixaram de criar dois registros de mídia para a mesma gravação, e o reenvio que a própria API pediu ao responder 500 deixou de ser descartado como duplicata.",
-        "Stream SSE solto enquanto a aba fica oculta e fechado em `try/finally`, para uma sessão aberta não reter vaga no provedor.",
         "Controle de acesso exigindo vínculo com a criança para alcançar uma gravação, liberação gravação a gravação, e listagem pelo fuso de quem olha em vez do fuso do servidor.",
-        "Privacidade por desenho: nenhum nome de paciente é enviado ao provedor — a sala é identificada pelo id da sessão.",
-        "Testes end-to-end em Playwright e segredos do provedor mapeados por ambiente no deploy."
+        "Privacidade por desenho: nenhum nome de paciente é enviado ao provedor; a sala é identificada pelo id da sessão."
       ]
     },
     {
@@ -175,9 +190,11 @@ export const ptPt: CV = {
       endDate: "2026-05-31",
       location: "Remoto",
       highlights: [
-        "Atuação de ponta a ponta no ciclo de engenharia, desenvolvendo e operando soluções backend em cloud (AWS e GCP).",
-        "Aplicação de práticas DevOps e ágeis para garantir entregas eficientes, estáveis e de alto valor.",
-        "Evolução contínua de plataforma em microsserviços, com foco em confiabilidade operacional."
+        "Plataforma de avaliações para instituições de ensino, com cerca de 15 serviços em Node.js (Express), Go, React e PostgreSQL, integrados por REST, MQTT e Pub/Sub.",
+        "Uma instância da plataforma por instituição: cerca de 20 em Knative sobre Kubernetes até 2025 e, em 2026, no Cloud Run, com escala, concorrência e probes ajustadas.",
+        "Entrega migrada do GitLab para o GitHub Actions, com autenticação no GCP sem chave (Workload Identity Federation), Artifact Registry, Skaffold e release-please por serviço.",
+        "Camada de dados partilhada em Go, com GORM e migrações versionadas e transacionais, e módulo de telemetria com OpenTelemetry.",
+        "Início da versão multi-tenant do admin, do front-end de professor e do importador de turmas, com Cloud Scheduler em Terraform."
       ]
     },
     {
@@ -191,9 +208,11 @@ export const ptPt: CV = {
       endDate: "2024-07-31",
       location: "Remoto",
       highlights: [
-        "Implementação de funcionalidades com autonomia e domínio do sistema.",
-        "Correção de bugs e manutenção evolutiva em ambiente de produção.",
-        "Desenvolvimento backend com Node.js e PostgreSQL, apoiando entregas contínuas do produto."
+        "Desenvolvimento full stack dos sistemas de professor e aluno, com Node.js (Express), PostgreSQL, MongoDB e React.",
+        "Banco de questões serverless na AWS: Lambdas em TypeScript por detrás do API Gateway, Prisma sobre Aurora PostgreSQL Serverless e deteção de questões duplicadas por semelhança de texto (pg_trgm com índice GiST).",
+        "Biometria facial nas provas com AWS Rekognition no backend e MediaPipe no navegador, que bloqueia a fotografia sem rosto.",
+        "Registo de eventos em Go (Gin) publicado no Pub/Sub e consolidado no BigQuery, a correr em Knative.",
+        "Leitura da folha de respostas em tempo real por MQTT, exportação de prova e folha de respostas com código QR em DOCX e PDF, e controlo de acesso por papel com casbin e JWT."
       ]
     },
     {
@@ -273,7 +292,48 @@ export const ptPt: CV = {
   ],
   projects: [
     {
-      name: "Soltar Pipa — soltarpipa.online",
+      name: "CaseCellShop",
+      context: "Fábrica de software agêntica · estudo de caso técnico · 2026",
+      repository: "https://github.com/roneyrogerio/casecellshop-backend",
+      stack: [
+        "Node.js",
+        "TypeScript",
+        "Express",
+        "PostgreSQL",
+        "Amazon SQS",
+        "OpenTelemetry",
+        "Prometheus",
+        "Docker",
+        "Claude Code"
+      ],
+      highlights: [
+        "Além de resolver o desafio, o repositório demonstra uma fábrica de software agêntica de ponta a ponta: no Claude Code, um agente escreve os testes sem ler a implementação, outro implementa sem os poder alterar e um revisor só de leitura audita cada parte; hooks bloqueiam o agente que sai dos ficheiros do seu papel.",
+        "Cada critério de aceitação da especificação tem um ID citado pelo teste que o prova; o CI publica a tabela critério × teste e corre CodeQL, testes de propriedade e de integração contra PostgreSQL e uma fila compatível com SQS (ElasticMQ).",
+        "Backend entre uma loja online e um ERP legado: o checkout responde 202 e a encomenda segue por outbox transacional e fila SQS até um worker com retry com full jitter, DLQ e reconciliação; uma mensagem duplicada ou um worker morto a meio da chamada não geram segunda fatura.",
+        "Reserva de stock atómica e idempotente pela `Idempotency-Key`: 50 checkouts simultâneos com stock de 5 aceitam exatamente 5. Montra com cache single-flight e stale-if-error.",
+        "Observabilidade com OpenTelemetry e Jaeger, métricas no formato do Prometheus, SLOs e alertas de burn rate em PromQL, com runbooks."
+      ]
+    },
+    {
+      name: "IA local para agentes de código",
+      context: "Projeto pessoal · 2026",
+      repository: "https://github.com/roneyrogerio",
+      stack: [
+        "Ollama",
+        "llama.cpp",
+        "Go",
+        "Python",
+        "Linux"
+      ],
+      highlights: [
+        "Servidor de LLMs auto-alojado com Ollama e llama.cpp, a servir os agentes do GitHub Copilot no VS Code.",
+        "Avaliação própria para escolher o modelo de cada agente: o código gerado é compilado e testado contra testes ocultos em Go, TypeScript e Flutter, com armadilhas de API inventada e cenários de agente com ferramentas; em Go, o modelo escolhido passou em 95% das tarefas, contra 48–56% dos descartados.",
+        "Proxy em Go entre o editor e o Ollama, que ajusta o prompt do agente, aplica a amostragem de cada modelo e aquece a cache antes de cada nova conversa: a primeira resposta desceu de 45–60 s para cerca de 8 s.",
+        "Configuração escolhida por medição em sessões reais de agente: backend de inferência, tamanho de contexto e uso de memória."
+      ]
+    },
+    {
+      name: "Soltar Pipa",
       context: "Projeto pessoal · multijogador em tempo real",
       url: "https://soltarpipa.online",
       stack: [
@@ -289,14 +349,14 @@ export const ptPt: CV = {
       highlights: [
         "Servidor autoritativo em Go: toda a física de voo e o duelo entre linhas correm no servidor, e o navegador apenas desenha e envia os controlos, o que remove a superfície de batota no cliente.",
         "Protocolo binário próprio sobre WebSocket, little endian, com frame de referência gravado pelo Go e decodificado pelo teste do cliente em TypeScript: mudar um lado sem o outro quebra a build.",
-        "Área de interesse que trata cada jogador como um segmento de reta, da mão até a pipa, em grade espacial de 48 m com raio de 120 m e histerese — 12 µs por jogador, sem alocação.",
+        "Área de interesse que trata cada jogador como um segmento de reta, da mão até a pipa, em grade espacial de 48 m com raio de 120 m e histerese: 12 µs por jogador, sem alocação.",
         "Otimização guiada por perfil: varrimento ordenada no lugar da comparação de todos os pares (28 ms para ~1 ms por tick) e quickselect no lugar de ordenação na seleção de pipas por envio (16% para 2,4% da CPU do tick).",
         "Teste de carga próprio com 5.000 WebSockets simultâneos, sem falha de conexão nem expulsão; em produção a sala roda com 140 voadores a 15 fotogramas por segundo, limite definido pela banda do balanceador de 10 Mbps, e não pela CPU.",
         "Produção em Knative sobre Kubernetes, com dois serviços e dois domínios, imagens no GHCR e versionamento automatizado por release-please."
       ]
     },
     {
-      name: "Currículo multilingue — roneyrogerio.dev",
+      name: "Currículo multilingue",
       context: "Projeto pessoal",
       repository: "https://github.com/roneyrogerio/curriculum",
       url: "https://roneyrogerio.dev",
@@ -319,26 +379,15 @@ export const ptPt: CV = {
       ]
     },
     {
-      name: "Receitex — receitex.com.br",
+      name: "Receitex",
       context: "Projeto pessoal · sem manutenção, ainda disponível",
       url: "https://receitex.com.br",
       stack: ["WordPress", "PHP", "React", "API da OpenAI", "MySQL", "Docker", "Kubernetes", "Knative"],
       highlights: [
-        "Site de receitas com plugin próprio, o CulinAI: um painel em React dentro do admin do WordPress que gera a receita inteira — título, ingredientes com frações, modo de preparo, categorias e tags — e a publica como post.",
+        "Site de receitas com plugin próprio, o CulinAI: um painel em React dentro do admin do WordPress que gera a receita inteira (título, ingredientes com frações, modo de preparo, categorias e tags) e a publica como post.",
         "Texto e foto do prato gerados por IA, com a imagem enviada à biblioteca de mídia por rotas REST próprias do plugin.",
         "Empacotado em contentor a partir da imagem oficial do WordPress, a correr como Knative Service sobre Kubernetes, com MySQL, domínio próprio e TLS.",
-        "Não é mais mantido, e continua disponível de propósito: é o registro de um site inteiro escrito por IA quando isso ainda era novidade. As imagens são da primeira geração dos modelos — reconhecíveis como o prato certo, e visivelmente aquém do que se produz hoje."
-      ]
-    },
-    {
-      name: "minishell",
-      context: "42 São Paulo · C",
-      repository: "https://github.com/roneyrogerio/minishell",
-      stack: ["C", "Chamadas de sistema POSIX"],
-      highlights: [
-        "Terminal Linux implementado em C com chamadas de sistema, sem biblioteca de lexer.",
-        "Suporte a múltiplos comandos, aspas simples e duplas, escape de caracteres, pipelines e redireções (`<`, `>` e `>>`).",
-        "Built-ins (`echo`, `cd`, `pwd`, `export`, `unset`, `env`, `exit`), sinais (`ctrl-C`, `ctrl-D`, `ctrl-\\`) e variáveis de ambiente."
+        "Não é mais mantido, e continua disponível de propósito: é o registro de um site inteiro escrito por IA quando isso ainda era novidade. As imagens são da primeira geração dos modelos: reconhecíveis como o prato certo, e visivelmente aquém do que se produz hoje."
       ]
     },
     {
@@ -359,94 +408,27 @@ export const ptPt: CV = {
       highlights: [
         "API REST em Go com Gin e persistência em SQLite, para registo de clientes e processamento de patrimônio investido.",
         "Integração GraphQL com o Pipefy e recebimento de webhooks com controle de idempotência: o mesmo evento entregue duas vezes não é processado duas vezes.",
-        "Rastreamento distribuído com OpenTelemetry e Jaeger, e ambiente local completo em Docker Compose — mock GraphQL, coletor e API com recarga automática — subindo com um comando.",
+        "Rastreamento distribuído com OpenTelemetry e Jaeger, e ambiente local completo em Docker Compose (mock GraphQL, coletor e API com recarga automática) subindo com um comando.",
         "O mesmo roteador serve HTTP local e AWS Lambda por proxy integration do API Gateway, com testes automatizados cobrindo as rotas."
       ]
     },
     {
-      name: "cub3D e raycast-engine",
-      context: "42 São Paulo · 2020",
-      repository: "https://github.com/roneyrogerio/cub3D",
-      stack: ["C", "Raycasting", "Makefile"],
+      name: "Projetos da 42 São Paulo",
+      context: "C, C++ e Assembly · 2020–2021",
+      repository: "https://github.com/roneyrogerio",
+      stack: [
+        "C",
+        "C++",
+        "Assembly",
+        "Chamadas de sistema POSIX",
+        "Docker",
+        "NGINX"
+      ],
       highlights: [
-        "Jogo demo pseudo-3D desenhado por raycasting em C, com a engine extraída para biblioteca própria e o jogo consumindo apenas a interface dela.",
-        "A biblioteca expõe câmera, minimapa, tamanho de janela e atualização de movimento, e desenha a cena por ponteiro de função passado pelo chamador."
-      ]
-    },
-    {
-      name: "libbmp",
-      context: "42 São Paulo · 2020",
-      repository: "https://github.com/roneyrogerio/libbmp",
-      stack: ["C"],
-      highlights: [
-        "Biblioteca em C pura para ler, criar, alterar pixel a pixel e gravar imagens BMP de 24 e 32 bits por pixel.",
-        "Trabalha direto sobre o formato do ficheiro e a ordem de bytes little endian, sem dependência externa."
-      ]
-    },
-    {
-      name: "ft_server",
-      context: "42 São Paulo · 2020",
-      repository: "https://github.com/roneyrogerio/ft_server",
-      stack: ["Docker", "NGINX", "PHP", "MySQL", "WordPress"],
-      highlights: [
-        "Imagem Docker única servindo NGINX, PHP, MySQL, WordPress e phpMyAdmin, configurados do zero."
-      ]
-    },
-    {
-      name: "ft_services",
-      context: "42 São Paulo · 2020",
-      repository: "https://github.com/roneyrogerio/ft_services",
-      stack: ["Administração de sistemas", "Redes", "Containers"],
-      highlights: [
-        "Projeto de administração de sistemas e redes: provisionamento e orquestração de serviços em contentores."
-      ]
-    },
-    {
-      name: "libasm",
-      context: "42 São Paulo · 2020",
-      repository: "https://github.com/roneyrogerio/libasm",
-      stack: ["Assembly", "C"],
-      highlights: [
-        "Funções da biblioteca padrão C reescritas em Assembly, com as convenções de chamada e o retorno de erro do original."
-      ]
-    },
-    {
-      name: "libft",
-      context: "42 São Paulo · 2020",
-      repository: "https://github.com/roneyrogerio/libft",
-      stack: ["C"],
-      highlights: [
-        "Reimplementação das funções da biblioteca padrão C — memória, strings, conversões e saída por descritor —, escritas do zero para entender o que cada uma custa.",
-        "Inclui uma lista ligada própria com criação, inserção nas duas pontas, iteração, mapeamento e liberação."
-      ]
-    },
-    {
-      name: "ft_printf",
-      context: "42 São Paulo · 2020",
-      repository: "https://github.com/roneyrogerio/ft_printf",
-      stack: ["C", "Variadic functions"],
-      highlights: [
-        "Reimplementação do printf em C, com número variável de argumentos e despacho por especificador de formato, apoiada na libft própria."
-      ]
-    },
-    {
-      name: "get_next_line",
-      context: "42 São Paulo · 2020",
-      repository: "https://github.com/roneyrogerio/get_next_line",
-      stack: ["C", "Chamadas de sistema POSIX"],
-      highlights: [
-        "Função que lê um ficheiro linha a linha a partir de um descritor, usando apenas `read`, `malloc` e `free`, com o buffer definido em tempo de compilação.",
-        "A segunda versão corrigiu o fuga que a primeira deixava quando o ficheiro não era lido até o fim — o estado pendente ficava alocado sem dono."
-      ]
-    },
-    {
-      name: "Módulos de C++",
-      context: "42 São Paulo · 2021",
-      repository: "https://github.com/roneyrogerio/cpp_module_00",
-      stack: ["C++"],
-      highlights: [
-        "Primeiros módulos de C++ da 42: leitura de argumentos da linha de comando e uma agenda em memória com os comandos ADD, SEARCH e EXIT.",
-        "O módulo seguinte reúne mais cinco exercícios, em cpp_module_01."
+        "minishell: terminal Linux em C com pipelines, redirecionamentos, aspas, variáveis de ambiente, sinais e built-ins, sem biblioteca de lexer.",
+        "cub3D: jogo pseudo-3D por raycasting em C, com o motor extraído para uma biblioteca própria.",
+        "Bibliotecas escritas de raiz: a libc em C (libft, ft_printf e get_next_line), funções da libc em Assembly (libasm) e leitura e escrita de imagens BMP (libbmp).",
+        "ft_server e ft_services: NGINX, PHP, MySQL e WordPress configurados de raiz em Docker, e serviços orquestrados em contentores."
       ]
     }
   ],
@@ -529,27 +511,6 @@ export const ptPt: CV = {
       workload: "10 h",
       period: "1º semestre de 2023",
       url: "/certificados/estruturas-de-dados-em-python.pdf"
-    },
-    {
-      name: "Tecnologias de Informação Aplicadas ao Direito",
-      issuer: "Unopar",
-      workload: "60 h",
-      period: "2º semestre de 2023",
-      url: "/certificados/tecnologias-de-informacao-aplicadas-ao-direito.pdf"
-    },
-    {
-      name: "Direito Eletrônico",
-      issuer: "Unopar",
-      workload: "60 h",
-      period: "2º semestre de 2023",
-      url: "/certificados/direito-eletronico.pdf"
-    },
-    {
-      name: "Modelos de Gestão",
-      issuer: "Unopar",
-      workload: "60 h",
-      period: "2º semestre de 2023",
-      url: "/certificados/modelos-de-gestao.pdf"
     }
   ],
   languages: [
@@ -567,13 +528,18 @@ export const ptPt: CV = {
     "Frontend Engineer",
     "Desenvolvedor Full Stack",
     "Full Stack Engineer",
+    "Inteligência artificial",
+    "IA generativa",
+    "Desenvolvimento assistido por IA",
+    "Engenharia de prompt",
     "Sistemas distribuídos",
-    "WebSocket",
+    "Escalabilidade",
     "SQL",
     "NoSQL",
     "Amazon Web Services",
     "Alta disponibilidade",
     "Confiabilidade",
+    "Revisão de código",
     "Metodologias ágeis",
     "Scrum"
   ],
