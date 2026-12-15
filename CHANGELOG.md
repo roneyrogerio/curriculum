@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.12.0](https://github.com/roneyrogerio/curriculum/compare/v0.11.0...v0.12.0) (2026-12-15)
+
+
+### Funcionalidades
+
+* acrescentar as certificações Claude 101 e Claude Code 101 da Anthropic ([7e7fbea](https://github.com/roneyrogerio/curriculum/commit/7e7fbeaffd7c0e2a5c70a53f808cafc0e109d1c3))
+
 ## [0.11.0](https://github.com/roneyrogerio/curriculum/compare/v0.10.1...v0.11.0) (2026-12-11)
 
 
