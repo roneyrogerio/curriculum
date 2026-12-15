@@ -447,6 +447,20 @@ export const enGb: CV = {
   ],
   certifications: [
     {
+      name: "Claude Academy: Claude 101",
+      issuer: "Anthropic",
+      issued: "Dec 2026",
+      credentialId: "105004a8650d8f1f1ed5fa6a8edddd34",
+      url: "https://academy.claude.com/verify/105004a8650d8f1f1ed5fa6a8edddd34"
+    },
+    {
+      name: "Claude Academy: Claude Code 101",
+      issuer: "Anthropic",
+      issued: "Dec 2026",
+      credentialId: "9414c7c03522e1940dc41d03b3ea7f55",
+      url: "https://academy.claude.com/verify/9414c7c03522e1940dc41d03b3ea7f55"
+    },
+    {
       name: "Next.js App Router Fundamentals",
       issuer: "Vercel",
       issued: "Aug 2026",
