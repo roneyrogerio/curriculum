@@ -52,10 +52,15 @@ function isClaimShaped(raw: string, word: string) {
   return /\p{Ll}\p{Lu}|\p{Lu}\p{Lu}|[0-9+#]/u.test(raw) || PRODUCTS.has(word);
 }
 
-/** Every number a sentence states, normalised so "1.000" and "1000" agree. */
+/**
+ * Every number a sentence states, normalised so "1.000" and "1000" agree, and
+ * so the comma or full stop after a number is not read as part of it.
+ */
 function numbersIn(value: string) {
   return new Set(
-    [...value.matchAll(/\d[\d.,]*/g)].map((match) => match[0].replace(/[.,](?=\d{3}\b)/g, ""))
+    [...value.matchAll(/\d[\d.,]*/g)].map((match) =>
+      match[0].replace(/[.,]+$/, "").replace(/[.,](?=\d{3}\b)/g, "")
+    )
   );
 }
 

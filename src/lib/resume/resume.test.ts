@@ -257,6 +257,19 @@ describe("verification of what the model wrote", () => {
     expect(repaired.positions[0].bullets[0].text).toBe(original);
   });
 
+  it("reads a number the fact states as the same number before a comma or a full stop", () => {
+    // "202," and "500." were rolled back as invented: the punctuation after a
+    // number was read as part of it, so a figure kept word for word failed.
+    const index = facts.positions.findIndex((entry) => entry.highlights.some((fact) => /\d/.test(fact.text)));
+    const fact = facts.positions[index].highlights.find((fact) => /\d/.test(fact.text))!;
+    const number = fact.text.match(/\d+/)![0];
+    const plan = fullPlan();
+    const bullet = plan.positions[index].bullets.findIndex((b) => b.sourceId === fact.id);
+    plan.positions[index].bullets[bullet] = { sourceId: fact.id, text: `Cheguei a ${number}, depois a ${number}.` };
+    const { violations } = verifyPlan(cv, facts, plan);
+    expect(violations.filter((v) => v.kind === "invented-number")).toHaveLength(0);
+  });
+
   it("allows a synonym the entry itself vouches for", () => {
     // The project lists Go in its stack, so a rewrite of one of its bullets
     // may say "Golang": one name for one thing.
