@@ -9,8 +9,16 @@
  */
 import type { ResumePlan } from "./plan";
 
-/** The cheapest that does the job. The full ranking is in `.env.example`. */
-export const DEFAULT_MODEL = "gpt-5-nano";
+/**
+ * The cheapest that does the job. The full ranking is in `.env.example`.
+ *
+ * Moved from gpt-5.6-luna, measured on two postings, twice each, at "low": at
+ * under half the price it kept more figures (six bullets with a number against
+ * four and a half) and nearly the same text — once the prompt stopped asking
+ * for brevity for its own sake, which this model took literally. "medium" and
+ * `text.verbosity` added cost and nothing else.
+ */
+export const DEFAULT_MODEL = "gpt-6-luna";
 const ENDPOINT = "https://api.openai.com/v1/responses";
 
 /**
@@ -22,8 +30,7 @@ const ENDPOINT = "https://api.openai.com/v1/responses";
  * over a number in its footer.
  */
 const RATES: Record<string, { input: number; output: number }> = {
-  "gpt-5-nano": { input: 0.05, output: 0.4 },
-  "gpt-5-mini": { input: 0.25, output: 2.0 },
+  "gpt-6-luna": { input: 0.1, output: 0.5 },
   "gpt-5.6-luna": { input: 0.2, output: 1.2 },
   "gpt-5.6-terra": { input: 2.0, output: 12.0 },
   "gpt-5.6-sol": { input: 4.0, output: 20.0 },

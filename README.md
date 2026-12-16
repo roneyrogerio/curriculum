@@ -129,9 +129,9 @@ Nada acima do cliente conhece a OpenAI, e nada abaixo dele conhece HTTP. Trocar 
 porque um ATS analisa cada um de forma diferente. O mesmo componente desenha o currículo
 padrão e o adaptado: dois renderizadores do mesmo documento divergem até um estar errado.
 
-**Modelos e custo.** Três chamadas, três modelos, cada um no tamanho do seu trabalho:
-`gpt-5-nano` para a triagem (ler o que está no anúncio não é julgamento) e `gpt-5.6-luna` para
-escrever o currículo e para a busca salarial. Uma geração sem estimativa de salário fica na
+**Modelos e custo.** Três chamadas, um modelo só, o `gpt-6-luna`, cada chamada com o esforço
+de raciocínio do seu trabalho: `low` para a triagem (ler o que está no anúncio não é
+julgamento) e para escrever o currículo, `medium` para a busca salarial. Uma geração sem estimativa de salário fica na
 casa de US$ 0,001; com as duas buscas na web, que são a metade cara, alguns centavos. O
 ranking completo, com quando trocar, está em `.env.example`.
 O currículo vai antes do anúncio no prompt de propósito: a OpenAI cacheia o prefixo mais longo

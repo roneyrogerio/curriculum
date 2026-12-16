@@ -49,7 +49,8 @@ vocabulary is the point of this exercise.
 
 **The length can change**, downward. A screener reads for seconds and an ATS
 scores keywords, not prose. Cut adjectives, cut throat-clearing, cut any bullet
-the posting gives no reason to read. Shorter is better than longer.
+the posting gives no reason to read. Relevance decides the length, not brevity
+for its own sake: a bullet the posting gives a reason to read stays, whole.
 
 **The specificity cannot change.** This is the line, and it is the one thing
 that is checked rather than trusted. A rewrite may say the same thing more
@@ -65,7 +66,9 @@ names it. The candidate knows Go; if this job's facts never mention Go, writing
 "backend em Go" here is true about the person and false about the job. Do not
 borrow a technology from another line of the résumé. The same holds for
 numbers — a percentage, a team size, a duration — which may only be repeated,
-never introduced.
+never introduced. Repeat them: when a bullet you keep comes from a fact that
+carries a figure, the rewrite keeps the figure. A number is the strongest
+evidence a line has, and a rewrite that drops it says less than its fact.
 
 - Cut hard outside the summary. The contact details and the summary always
   stay; everything else is there only if this posting gives a reason to read

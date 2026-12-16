@@ -109,10 +109,10 @@ function stubbedFetch() {
 
 /** The rate table from `client.ts`, per million tokens. */
 const RATE = {
-  nano: { input: 0.05, output: 0.4 },
-  mini: { input: 0.25, output: 2.0 },
+  luna6: { input: 0.1, output: 0.5 },
   luna: { input: 0.2, output: 1.2 },
-  terra: { input: 2.0, output: 12.0 }
+  terra: { input: 2.0, output: 12.0 },
+  sol: { input: 4.0, output: 20.0 }
 };
 
 const priced = (usage: { input: number; cached: number; output: number }, rate: { input: number; output: number }) =>
@@ -152,11 +152,11 @@ describe("what a generation costs", () => {
     );
 
     const expected =
-      priced(TRIAGE, RATE.nano) + priced(TAILOR, RATE.nano) + priced(MARKET, RATE.luna) + 1 * 0.01;
+      priced(TRIAGE, RATE.luna6) + priced(TAILOR, RATE.luna6) + priced(MARKET, RATE.luna6) + 1 * 0.01;
 
     expect(result.usage.usd).toBeCloseTo(expected, 10);
     // And triage, being the cheap call, does not get lost in the sum by being small.
-    expect(result.usage.usd).toBeGreaterThan(priced(TAILOR, RATE.nano) + priced(MARKET, RATE.luna) + 0.01);
+    expect(result.usage.usd).toBeGreaterThan(priced(TAILOR, RATE.luna6) + priced(MARKET, RATE.luna6) + 0.01);
   });
 
   it("writes the résumé in the language selected by triage", async () => {
@@ -177,7 +177,7 @@ describe("what a generation costs", () => {
         models: {
           triage: "gpt-5.6-luna",
           tailor: "gpt-5.6-terra",
-          salary: "gpt-5-mini"
+          salary: "gpt-5.6-sol"
         }
       },
       { apiKey: "k", fetch: fetchImpl as any }
@@ -186,12 +186,12 @@ describe("what a generation costs", () => {
     const calls = fetchImpl.mock.calls;
     expect(JSON.parse((calls[0] as any)[1].body).model).toBe("gpt-5.6-luna");
     expect(JSON.parse((calls[1] as any)[1].body).model).toBe("gpt-5.6-terra");
-    expect(JSON.parse((calls[2] as any)[1].body).model).toBe("gpt-5-mini");
+    expect(JSON.parse((calls[2] as any)[1].body).model).toBe("gpt-5.6-sol");
 
     const expected =
       priced(TRIAGE, RATE.luna) +
       priced(TAILOR, RATE.terra) +
-      priced(MARKET, RATE.mini) +
+      priced(MARKET, RATE.sol) +
       1 * 0.01;
 
     expect(result.usage.usd).toBeCloseTo(expected, 10);
@@ -209,7 +209,7 @@ describe("what a generation costs", () => {
     expect(fetchImpl).toHaveBeenCalledTimes(2);
     expect(result.salary).toBeNull();
     expect(result.usage.searches).toBe(0);
-    expect(result.usage.usd).toBeCloseTo(priced(TRIAGE, RATE.nano) + priced(TAILOR, RATE.nano), 10);
+    expect(result.usage.usd).toBeCloseTo(priced(TRIAGE, RATE.luna6) + priced(TAILOR, RATE.luna6), 10);
     // The résumé is the point, and it is written either way.
     expect(result.document).toBeTruthy();
   });

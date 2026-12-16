@@ -32,7 +32,7 @@ export { bandOf, companyBandOf } from "./band";
 const ENDPOINT = "https://api.openai.com/v1/responses";
 
 /** A model that carries the tool. See `client.ts` on why this is pinned. */
-export const SEARCH_MODEL = "gpt-5.6-luna";
+export const SEARCH_MODEL = "gpt-6-luna";
 
 /**
  * Billed per search, on top of the tokens — and the pages a search retrieves

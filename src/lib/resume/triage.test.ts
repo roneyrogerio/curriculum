@@ -9,7 +9,8 @@
  * against a body of text.
  */
 import { describe, expect, it } from "vitest";
-import { localeOf, parseTriage } from "./triage";
+import { OpenAiError } from "./client";
+import { localeOf, parseTriage, triagePosting } from "./triage";
 
 const answer = (fields: Record<string, unknown>) => ({
   output: [{ type: "message", content: [{ type: "output_text", text: JSON.stringify(fields) }] }],
@@ -45,5 +46,32 @@ describe("parseTriage", () => {
   it("composes the locale from the answer rather than reading one", () => {
     const triage = parseTriage(answer({ bodyLanguage: "en", country: "Brasil" }));
     expect(triage.language).toBe("en-us");
+  });
+});
+
+describe("triagePosting", () => {
+  it("carries OpenAI's own message, so a retired model is named in the log", async () => {
+    const retired = {
+      error: {
+        message: "The model `gpt-5-nano` has been deprecated, learn more here: https://platform.openai.com/docs/deprecations",
+        type: "invalid_request_error",
+        code: "model_not_found"
+      }
+    };
+    const fetch = async () => new Response(JSON.stringify(retired), { status: 404 });
+
+    const failure = await triagePosting("Vaga", { apiKey: "k", fetch: fetch as typeof globalThis.fetch }).catch((e) => e);
+
+    expect(failure).toBeInstanceOf(OpenAiError);
+    expect(failure.status).toBe(404);
+    expect(failure.message).toContain("gpt-5-nano` has been deprecated");
+  });
+
+  it("falls back to the status when the body is not JSON", async () => {
+    const fetch = async () => new Response("<html>bad gateway</html>", { status: 502 });
+
+    const failure = await triagePosting("Vaga", { apiKey: "k", fetch: fetch as typeof globalThis.fetch }).catch((e) => e);
+
+    expect(failure.message).toBe("OpenAI returned 502");
   });
 });

@@ -123,9 +123,9 @@ export default defineConfig({
       OPENAI_API_KEY: envField.string({ context: "server", access: "secret", optional: true }),
       /*
        * One model per call, because the three perform distinct tasks:
-       * - Triage: reads the posting cheaply to extract metadata (default: gpt-5-nano)
-       * - Tailor: reasons over candidate facts and adapts the résumé (default: gpt-5.6-luna)
-       * - Salary: searches the web for current market compensation bands (default: gpt-5.6-luna)
+       * - Triage: reads the posting cheaply to extract metadata (default: gpt-6-luna)
+       * - Tailor: reasons over candidate facts and adapts the résumé (default: gpt-6-luna)
+       * - Salary: searches the web for current market compensation bands (default: gpt-6-luna)
        *
        * Previously only the tailoring model was configurable while the other
        * two were hardcoded in code. Now all three have defaults matching their
@@ -136,19 +136,19 @@ export default defineConfig({
         context: "server",
         access: "secret",
         optional: true,
-        default: "gpt-5-nano"
+        default: "gpt-6-luna"
       }),
       OPENAI_TAILOR_MODEL: envField.string({
         context: "server",
         access: "secret",
         optional: true,
-        default: "gpt-5.6-luna"
+        default: "gpt-6-luna"
       }),
       OPENAI_SALARY_MODEL: envField.string({
         context: "server",
         access: "secret",
         optional: true,
-        default: "gpt-5.6-luna"
+        default: "gpt-6-luna"
       })
     },
     /*

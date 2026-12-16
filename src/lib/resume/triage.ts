@@ -23,8 +23,14 @@ import type { Locale } from "../../data/types";
 
 const ENDPOINT = "https://api.openai.com/v1/responses";
 
-/** The cheapest in the table. This is reading, not judgement. */
-export const TRIAGE_MODEL = "gpt-5-nano";
+/**
+ * The cheapest in the table. This is reading, not judgement.
+ *
+ * It was gpt-5-nano until OpenAI shut that down on 2026-12-11 and listed this
+ * one as its replacement; at "low" it got the language right twelve times in
+ * twelve on the two postings `triagePosting` describes, at about the same price.
+ */
+export const TRIAGE_MODEL = "gpt-6-luna";
 
 export interface Triage {
   /** What this call cost, for the figure the panel shows. */
@@ -290,7 +296,18 @@ export async function triagePosting(posting: string, options: ClientOptions): Pr
   });
 
   if (!response.ok) {
-    throw new OpenAiError(`OpenAI returned ${response.status}`, response.status);
+    // Only the error's own message is read, as in `client.ts`: the body may echo
+    // the request back. A retired model is a 404 that says so, and without it
+    // the log would hold a bare status.
+    const detail = await response.text().catch(() => "");
+    let message = `OpenAI returned ${response.status}`;
+    try {
+      const parsed = JSON.parse(detail);
+      if (typeof parsed?.error?.message === "string") message = parsed.error.message;
+    } catch {
+      /* the body was not JSON; the status is all there is to report */
+    }
+    throw new OpenAiError(message, response.status);
   }
 
   return parseTriage(await response.json());

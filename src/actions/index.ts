@@ -120,6 +120,9 @@ function asActionError(error: unknown) {
     });
   }
   if (error instanceof OpenAiError) {
+    // The page shows a written message; the real one goes to the log, or a
+    // retired model reads as "OpenAI answered with an error" and nothing else.
+    console.error(`tailor action: OpenAI ${error.status}: ${error.message}`);
     return new ActionError({
       code: "BAD_GATEWAY",
       message:
