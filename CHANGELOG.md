@@ -1,5 +1,13 @@
 # Changelog
 
+## [0.12.1](https://github.com/roneyrogerio/curriculum/compare/v0.12.0...v0.12.1) (2026-12-16)
+
+
+### Correções
+
+* não ler a vírgula ou o ponto depois de um número como parte dele ([5ac8aff](https://github.com/roneyrogerio/curriculum/commit/5ac8affebc40cbab512038c8d76c6878246a242c))
+* trocar o gpt-5-nano, desligado pela OpenAI, pelo gpt-6-luna nas três chamadas ([5a747cf](https://github.com/roneyrogerio/curriculum/commit/5a747cf21b200f09ddc05bc5fff370fa278dffb1))
+
 ## [0.12.0](https://github.com/roneyrogerio/curriculum/compare/v0.11.0...v0.12.0) (2026-12-15)
 
 
