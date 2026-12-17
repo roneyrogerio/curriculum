@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.13.0](https://github.com/roneyrogerio/curriculum/compare/v0.12.1...v0.13.0) (2026-12-17)
+
+
+### Funcionalidades
+
+* levar às competências o que as certificações da Anthropic e o CaseCellShop provam ([512a2b3](https://github.com/roneyrogerio/curriculum/commit/512a2b303d9ea98a057307761ec2381e603a4187))
+
 ## [0.12.1](https://github.com/roneyrogerio/curriculum/compare/v0.12.0...v0.12.1) (2026-12-16)
 
 
