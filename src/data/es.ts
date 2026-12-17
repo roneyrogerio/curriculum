@@ -46,8 +46,9 @@ export const es: CV = {
       title: "IA e ingeniería agéntica",
       skills: [
         { name: "Ingeniería agéntica", alias: ["Fábrica de software agéntica", "Agentic SDLC", "Spec-Driven Development"], level: 4 },
-        { name: "Claude Code", alias: ["Subagentes y hooks"], level: 5 },
+        { name: "Claude Code", alias: ["Subagentes, skills y hooks", "MCP"], level: 5 },
         { name: "Integración de LLMs", alias: ["OpenAI", "Gemini", "Claude"], level: 4 },
+        { name: "Ingeniería de prompts", level: 4 },
         { name: "Salidas estructuradas", alias: ["Structured Outputs", "JSON Schema"], level: 4 },
         { name: "Evaluación de LLMs", alias: ["Evals", "LLM como juez"], level: 4 },
         { name: "Guardrails de LLM", alias: ["Validación de salidas", "Anonimización de datos personales"], level: 4 },
@@ -80,7 +81,7 @@ export const es: CV = {
         { name: "Idempotencia", alias: ["Idempotency", "Concurrencia"], level: 4 },
         { name: "Webhooks", level: 4 },
         { name: "Tiempo real", alias: ["WebSocket", "Server-Sent Events", "SSE", "MQTT"], level: 4 },
-        { name: "Pruebas automatizadas", alias: ["Vitest", "Jest", "Playwright", "Testcontainers"], level: 4 },
+        { name: "Pruebas automatizadas", alias: ["Vitest", "Jest", "Playwright", "Testcontainers", "Pruebas basadas en propiedades"], level: 4 },
         { name: "Desarrollo seguro", alias: ["Seguridad", "JWT", "RBAC"], level: 4 }
       ]
     },
@@ -95,7 +96,7 @@ export const es: CV = {
         { name: "Kubernetes", alias: ["K8s", "Knative"], level: 4 },
         { name: "Terraform", alias: ["Infraestructura como código", "IaC"], level: 4 },
         { name: "CI/CD con GitHub Actions", alias: ["Integración y entrega continuas", "GitLab CI"], level: 4 },
-        { name: "Observabilidad", alias: ["OpenTelemetry", "Prometheus", "Jaeger"], level: 4 },
+        { name: "Observabilidad", alias: ["OpenTelemetry", "Prometheus", "Jaeger", "SLOs"], level: 4 },
         { name: "Linux", level: 5 }
       ]
     },
@@ -542,7 +543,6 @@ export const es: CV = {
     "Inteligencia artificial",
     "IA generativa",
     "Desarrollo asistido por IA",
-    "Ingeniería de prompts",
     "Sistemas distribuidos",
     "Escalabilidad",
     "SQL",

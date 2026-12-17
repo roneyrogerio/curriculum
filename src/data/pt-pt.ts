@@ -49,8 +49,9 @@ export const ptPt: CV = {
       title: "IA e engenharia agêntica",
       skills: [
         { name: "Engenharia agêntica", alias: ["Fábrica de software agêntica", "Agentic SDLC", "Spec-Driven Development"], level: 4 },
-        { name: "Claude Code", alias: ["Subagentes e hooks"], level: 5 },
+        { name: "Claude Code", alias: ["Subagentes, skills e hooks", "MCP"], level: 5 },
         { name: "Integração de LLMs", alias: ["OpenAI", "Gemini", "Claude"], level: 4 },
+        { name: "Engenharia de prompt", level: 4 },
         { name: "Saídas estruturadas", alias: ["Structured Outputs", "JSON Schema"], level: 4 },
         { name: "Avaliação de LLMs", alias: ["Evals", "LLM como juiz"], level: 4 },
         { name: "Guardrails de LLM", alias: ["Validação de saída", "Anonimização de dados pessoais"], level: 4 },
@@ -83,7 +84,7 @@ export const ptPt: CV = {
         { name: "Idempotência", alias: ["Idempotency", "Concorrência"], level: 4 },
         { name: "Webhooks", level: 4 },
         { name: "Tempo real", alias: ["WebSocket", "Server-Sent Events", "SSE", "MQTT"], level: 4 },
-        { name: "Testes automatizados", alias: ["Vitest", "Jest", "Playwright", "Testcontainers"], level: 4 },
+        { name: "Testes automatizados", alias: ["Vitest", "Jest", "Playwright", "Testcontainers", "Testes de propriedade"], level: 4 },
         { name: "Desenvolvimento seguro", alias: ["Segurança", "JWT", "RBAC"], level: 4 }
       ]
     },
@@ -98,7 +99,7 @@ export const ptPt: CV = {
         { name: "Kubernetes", alias: ["K8s", "Knative"], level: 4 },
         { name: "Terraform", alias: ["Infraestrutura como código", "IaC"], level: 4 },
         { name: "CI/CD com GitHub Actions", alias: ["Integração e entrega contínuas", "GitLab CI"], level: 4 },
-        { name: "Observabilidade", alias: ["OpenTelemetry", "Prometheus", "Jaeger"], level: 4 },
+        { name: "Observabilidade", alias: ["OpenTelemetry", "Prometheus", "Jaeger", "SLOs"], level: 4 },
         { name: "Linux", level: 5 }
       ]
     },
@@ -545,7 +546,6 @@ export const ptPt: CV = {
     "Inteligência artificial",
     "IA generativa",
     "Desenvolvimento assistido por IA",
-    "Engenharia de prompt",
     "Sistemas distribuídos",
     "Escalabilidade",
     "SQL",

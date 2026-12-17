@@ -47,8 +47,9 @@ export const fr: CV = {
       title: "IA et ingénierie agentique",
       skills: [
         { name: "Ingénierie agentique", alias: ["Usine logicielle agentique", "Agentic SDLC", "Spec-Driven Development"], level: 4 },
-        { name: "Claude Code", alias: ["Sous-agents et hooks"], level: 5 },
+        { name: "Claude Code", alias: ["Sous-agents, skills et hooks", "MCP"], level: 5 },
         { name: "Intégration de LLM", alias: ["OpenAI", "Gemini", "Claude"], level: 4 },
+        { name: "Ingénierie de prompts", level: 4 },
         { name: "Sorties structurées", alias: ["Structured Outputs", "JSON Schema"], level: 4 },
         { name: "Évaluation de LLM", alias: ["Evals", "LLM comme juge"], level: 4 },
         { name: "Garde-fous de LLM", alias: ["Guardrails", "Validation des sorties", "Anonymisation des données personnelles"], level: 4 },
@@ -81,7 +82,7 @@ export const fr: CV = {
         { name: "Idempotence", alias: ["Idempotency", "Concurrence"], level: 4 },
         { name: "Webhooks", level: 4 },
         { name: "Temps réel", alias: ["WebSocket", "Server-Sent Events", "SSE", "MQTT"], level: 4 },
-        { name: "Tests automatisés", alias: ["Vitest", "Jest", "Playwright", "Testcontainers"], level: 4 },
+        { name: "Tests automatisés", alias: ["Vitest", "Jest", "Playwright", "Testcontainers", "Tests basés sur les propriétés"], level: 4 },
         { name: "Développement sécurisé", alias: ["Sécurité", "JWT", "RBAC"], level: 4 }
       ]
     },
@@ -96,7 +97,7 @@ export const fr: CV = {
         { name: "Kubernetes", alias: ["K8s", "Knative"], level: 4 },
         { name: "Terraform", alias: ["Infrastructure as code", "IaC"], level: 4 },
         { name: "CI/CD avec GitHub Actions", alias: ["Intégration et livraison continues", "GitLab CI"], level: 4 },
-        { name: "Observabilité", alias: ["OpenTelemetry", "Prometheus", "Jaeger"], level: 4 },
+        { name: "Observabilité", alias: ["OpenTelemetry", "Prometheus", "Jaeger", "SLO"], level: 4 },
         { name: "Linux", level: 5 }
       ]
     },
@@ -515,7 +516,6 @@ export const fr: CV = {
     "Intelligence artificielle",
     "IA générative",
     "Développement assisté par IA",
-    "Ingénierie de prompts",
     "Systèmes distribués",
     "Scalabilité",
     "SQL",

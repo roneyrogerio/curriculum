@@ -48,8 +48,9 @@ export const enGb: CV = {
       title: "AI and agentic engineering",
       skills: [
         { name: "Agentic engineering", alias: ["Agentic software factory", "Agentic SDLC", "Spec-Driven Development"], level: 4 },
-        { name: "Claude Code", alias: ["Subagents and hooks"], level: 5 },
+        { name: "Claude Code", alias: ["Subagents, skills and hooks", "MCP"], level: 5 },
         { name: "LLM integration", alias: ["OpenAI", "Gemini", "Claude"], level: 4 },
+        { name: "Prompt engineering", level: 4 },
         { name: "Structured Outputs", alias: ["JSON Schema"], level: 4 },
         { name: "LLM evaluation", alias: ["Evals", "LLM-as-judge"], level: 4 },
         { name: "LLM guardrails", alias: ["Output validation", "PII anonymisation"], level: 4 },
@@ -82,7 +83,7 @@ export const enGb: CV = {
         { name: "Idempotency", alias: ["Concurrency"], level: 4 },
         { name: "Webhooks", level: 4 },
         { name: "Real time", alias: ["WebSocket", "Server-Sent Events", "SSE", "MQTT"], level: 4 },
-        { name: "Automated testing", alias: ["Vitest", "Jest", "Playwright", "Testcontainers"], level: 4 },
+        { name: "Automated testing", alias: ["Vitest", "Jest", "Playwright", "Testcontainers", "Property-based testing"], level: 4 },
         { name: "Secure development", alias: ["Security", "JWT", "RBAC"], level: 4 }
       ]
     },
@@ -97,7 +98,7 @@ export const enGb: CV = {
         { name: "Kubernetes", alias: ["K8s", "Knative"], level: 4 },
         { name: "Terraform", alias: ["Infrastructure as code", "IaC"], level: 4 },
         { name: "CI/CD with GitHub Actions", alias: ["Continuous integration and delivery", "GitLab CI"], level: 4 },
-        { name: "Observability", alias: ["OpenTelemetry", "Prometheus", "Jaeger"], level: 4 },
+        { name: "Observability", alias: ["OpenTelemetry", "Prometheus", "Jaeger", "SLOs"], level: 4 },
         { name: "Linux", level: 5 }
       ]
     },
@@ -544,7 +545,6 @@ export const enGb: CV = {
     "Artificial intelligence",
     "Generative AI",
     "AI-assisted development",
-    "Prompt engineering",
     "Distributed systems",
     "Scalability",
     "SQL",
